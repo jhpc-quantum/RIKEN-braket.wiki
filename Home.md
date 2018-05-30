@@ -1,4 +1,4 @@
-Welcome to the bracket wiki!
+Welcome to the braket wiki!
 
 # Prerequisites and Installation
 
